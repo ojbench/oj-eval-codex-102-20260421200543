@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+code
+# Local tokens
+.env
+.acmoj_token

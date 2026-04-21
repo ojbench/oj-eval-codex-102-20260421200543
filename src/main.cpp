@@ -7,7 +7,7 @@ static inline int charToVal(char c) {
     if (c >= '0' && c <= '9') return c - '0';
     if (c >= 'A' && c <= 'Z') return c - 'A' + 10;
     if (c >= 'a' && c <= 'z') return c - 'a' + 10;
-    return 0; // inputs are valid by statement
+    return 0;
 }
 
 static inline char valToChar(int v) {
@@ -27,7 +27,7 @@ int main() {
 
     int L1 = (int)s1.size();
     int L2 = (int)s2.size();
-    int L = (L1 > L2 ? L1 : L2); // fixed width
+    int L = (L1 > L2 ? L1 : L2);
 
     string res(L, '0');
     int carry = 0;
@@ -42,8 +42,6 @@ int main() {
         carry = sum / B;
         res[L - 1 - i] = valToChar(digit);
     }
-
-    // Highest carry truncated by fixed width
 
     for (char &c : res) c = (char)toupper((unsigned char)c);
     cout << res << '\n';
